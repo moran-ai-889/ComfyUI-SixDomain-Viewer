@@ -13,8 +13,8 @@
 
 ## 📦 安装方式
 
-1. 将 `0-ComfyUI-SixDomain-Viewer` 文件夹放入 ComfyUI 的 `custom_nodes` 目录下：
-   `ComfyUI/custom_nodes/0-ComfyUI-SixDomain-Viewer`
+1. 将 `ComfyUI-SixDomain-Viewer` 文件夹放入 ComfyUI 的 `custom_nodes` 目录下：
+   `ComfyUI/custom_nodes/ComfyUI-SixDomain-Viewer`
 2. 重启 ComfyUI 后台。
 3. 在画布空白处双击搜索 **“六区”** 或 **“画廊”**，添加 `★ 墨染六区图文组合 (画廊版)` 节点。
 
@@ -28,7 +28,7 @@
 ## 📁 文件结构
 
 ```text
-0-ComfyUI-SixDomain-Viewer/
+ComfyUI-SixDomain-Viewer/
 ├── __init__.py             # 节点注册与后端 API 接口 (读取/保存/删除)
 ├── nodes.py                # 核心处理逻辑与提示词智能抓取算法
 ├── README.md               # 本说明文档
