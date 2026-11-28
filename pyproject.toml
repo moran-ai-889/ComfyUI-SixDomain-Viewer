@@ -1,0 +1,11 @@
+[project]
+name = "ComfyUI-Moran-SixDomain-Viewer"
+description = "★ 墨染六区图文组合：沉浸式悬浮画廊与智能预设库"
+version = "1.0.0"
+license = { text = "MIT" }
+authors = [{ name = "墨染星河" }]
+dependencies = []
+
+[tool.comfy]
+PublisherId = "moran"
+DisplayName = "★ 墨染六区图文组合 (画廊版)"
